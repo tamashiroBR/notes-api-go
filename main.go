@@ -172,7 +172,7 @@ func main() {
 	http.HandleFunc("/api/notes", handleNotes)
 	http.HandleFunc("/api/notes/", handleNotes)
 
-	port := ":8080"
+	port := ":9000"
 	fmt.Printf("🚀 Servidor iniciado em http://localhost%s\n", port)
 	fmt.Println("Endpoints disponíveis:")
 	fmt.Println("  GET    /api/notes       - Listar todas as notas")
