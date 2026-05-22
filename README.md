@@ -27,20 +27,20 @@ Um servidor HTTP simples e eficiente para gerenciar notas, com operações CRUD 
    ```bash
    go run main.go
    ```
-4. O servidor iniciará em `http://localhost:8080`
+4. O servidor iniciará em `http://localhost:9000`
 
 ## 🧪 Exemplos de Uso (cURL)
 
 **Criar uma nota:**
 ```bash
-curl -X POST http://localhost:8080/api/notes \
+curl -X POST http://localhost:9000/api/notes \
   -H "Content-Type: application/json" \
   -d '{"title":"Estudar Go","content":"Aprender goroutines e channels"}'
 ```
 
 **Listar notas:**
 ```bash
-curl http://localhost:8080/api/notes
+curl http://localhost:9000/api/notes
 ```
 
 ## 📄 Licença
