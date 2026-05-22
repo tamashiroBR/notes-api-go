@@ -21,7 +21,7 @@ Um servidor HTTP simples e eficiente para gerenciar notas, com operações CRUD 
 1. Clone o repositório
 2. Navegue até o diretório do projeto:
    ```bash
-   cd 3-notes-api-go
+   cd notes-api-go
    ```
 3. Execute o servidor:
    ```bash
